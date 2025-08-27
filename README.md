@@ -11,14 +11,14 @@ I'm Jayashree, a passionate AI and Data Science student, constantly exploring ho
 
 📂 Projects
 
-🚚 Vehicle Routing Problem with Genetic Algorithms
+🚚 **Vehicle Routing Problem with Genetic Algorithms**
 Optimized truck routing using DEAP library, reducing computational complexity by 25%.
 
-🔎 Dimensionality Reduction with KMeans
+🔎 **Dimensionality Reduction with KMeans**
 Boosted activity recognition accuracy (73% → 85%) using Gaussian Naïve Bayes.
 
-🧬 Cervical Cancer Detection
+🧬 **Cervical Cancer Detection**
 Built a Random Forest model to predict cancer risk with optimized hyperparameters.
 
-❤️ Heart Failure Analysis Dashboard
+❤️ **Heart Failure Analysis Dashboard**
 Designed a Tableau dashboard for actionable medical insights.
